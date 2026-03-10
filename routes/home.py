@@ -1,4 +1,4 @@
-from flask import Blueprint
+from flask import Blueprint,render_template
 
 
 home_route = Blueprint('home', __name__)
@@ -6,4 +6,4 @@ home_route = Blueprint('home', __name__)
 @home_route.route('/')
 def home():
     """Rota para a página inicial"""
-    return {'pagina': "Home"}
+    return render_template('index.html')
